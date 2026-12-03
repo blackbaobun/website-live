@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>CHOCH</title>
+  <style>
+    body { margin: 0; overflow: hidden; background: #000; color: #f3f1ea; }
+    #glcanvas { position: absolute; }
+    #canvas2d { display: none; }
+    #timer { position: absolute; z-index: 2; top: 90%; right: 10%; color: white; font: bold 2rem 'Courier New', monospace; }
+    #unavailable { position: absolute; inset: 0; place-content: center; padding: 24px; text-align: center; font: 16px/1.6 system-ui, sans-serif; }
+    #unavailable:not([hidden]) { display: grid; }
+  </style>
+  <script src="/404-game/game.js" defer></script>
+</head>
+<body>
+  <canvas id="glcanvas" aria-label="CHOCH game"></canvas>
+  <canvas id="canvas2d"></canvas>
+  <div id="timer">00:00:000</div>
+  <p id="unavailable" hidden>This browser cannot run the WebGL game. The home link above will take you back.</p>
+</body>
+</html>

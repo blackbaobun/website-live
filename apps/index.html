@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#cdcdcd" />
+  <title>Apps · Black Bao Studio</title>
+  <meta name="description" content="Small apps from Black Bao Studio. ZooClips (macOS 26+), ZooStats (macOS 14+), Sweepic (iOS 18+), lazyaws (macOS · Linux · Windows), typstmd (Browser · CLI), PlaneChat (iOS 18+ · Android 12+), Genogram (macOS 15+), recorder-osx (macOS 14.2+)." />
+  <link rel="canonical" href="https://blackbao.studio/apps/" />
+  <meta property="og:site_name" content="Black Bao Studio" />
+  <meta property="og:title" content="Apps · Black Bao Studio" />
+  <meta property="og:description" content="For Mac, iPhone, iPad and Android, the browser, and the terminal." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://blackbao.studio/apps/" />
+  <meta property="og:image" content="https://blackbao.studio/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/InterVariable.woff2" crossorigin />
+  <link rel="stylesheet" href="/apps.css" />
+  <style>/*! tailwindcss v4.2.4 | MIT License | https://tailwindcss.com */
+@layer theme{:root,:host{--sh-color-black:#000;--sh-color-white:#fff}:root{--type-sans:"Inter", ui-sans-serif, system-ui, sans-serif;--type-mono:"JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;--type-measure:58ch;--type-label:.75rem;--type-label-leading:1.33;--type-label-tracking:.06em;--type-small:.875rem;--type-small-leading:1.5;--type-small-tracking:-.006em;--type-body:clamp(1.0625rem, 1rem + .25vw, 1.125rem);--type-body-leading:1.5;--type-body-tracking:-.011em;--type-lead:clamp(1.25rem, 1.15rem + .5vw, 1.375rem);--type-lead-leading:1.45;--type-lead-tracking:-.017em;--type-h3:clamp(1.375rem, 1.3rem + .4vw, 1.5rem);--type-h3-leading:1.25;--type-h3-tracking:-.02em;--type-h2:clamp(1.75rem, 1.375rem + 1.6vw, 2.5rem);--type-h2-leading:1.15;--type-h2-tracking:-.022em;--type-h1:clamp(2.25rem, 1.5rem + 3.2vw, 4rem);--type-h1-leading:1.05;--type-h1-tracking:-.022em}}@layer base;@layer components{.sh{--u:clamp(17px, calc(15.143px + .476vw), 22px);--b:15px;font-family:var(--type-sans);-webkit-font-smoothing:antialiased}@media (min-width:768px){.sh{--b:20px}}[data-sh-landing]:focus{outline:none}.sh-menu{z-index:72;text-align:center;pointer-events:none;position:fixed;inset:0}.sh-menu.is-open{pointer-events:auto}.sh-menu__wrap{justify-content:flex-start;align-items:flex-start;width:100%;height:100%;display:flex;position:relative}@media (min-width:768px){.sh-menu[data-invert] .sh-menu__wrap.is-hot{filter:invert();transition:filter .1s ease-in-out}}a.sh-ring .sh-ring__band{top:50%;bottom:auto;left:50%}.sh-menu__anchor{z-index:10;position:relative}.sh-menu__mover{transition:transform .5s cubic-bezier(.4,0,.2,1);position:relative}.sh-ring{width:calc(var(--b) * var(--i));height:calc(var(--b) * var(--i));cursor:pointer;pointer-events:auto;font:inherit;-webkit-tap-highlight-color:transparent;border:0;border-radius:9999px;justify-content:center;align-items:center;padding:0;text-decoration:none;display:flex;position:absolute;top:0;left:0;transform:translate(-50%,-50%)}@media (scripting:enabled){.sh-menu:not(.is-live) .sh-ring{width:0;height:0}}.sh-ring:focus-visible{outline:none}.sh-ring__band{letter-spacing:.025em;white-space:nowrap;transform-origin:50%;pointer-events:none;justify-content:center;align-items:center;height:100%;font-weight:700;display:flex;position:absolute;bottom:0}.sh-ring__label{display:none}.sh-menu.is-open .sh-ring__label{display:block}.sh-ring__label--x svg{stroke:currentColor;stroke-width:1px;width:100%;height:100%;display:block;transform:rotate(45deg)}.sh-phone{z-index:73;pointer-events:none;width:46px;height:0;position:fixed;top:0;right:clamp(14px,4vw,64px)}@media (max-width:767px){.sh-phone{width:34px}}.sh-phone [role=button]:focus-visible{outline-offset:3px;outline:2px solid #ffcf4a}.sh-profile{z-index:70;pointer-events:none;color:#fff;place-items:center;display:grid;position:fixed;inset:0}.sh-profile.is-open{pointer-events:auto}.sh-profile.no-hole:before,html:not(.gl-on) :is([data-overlay=profile],[data-overlay=newsletter]):before{content:"";aspect-ratio:1;opacity:0;pointer-events:none;background:#000;border-radius:50%;width:min(92vmin,720px);transition:opacity .5s ease-out,transform .7s cubic-bezier(0,0,.2,1);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)scale(.86);box-shadow:0 0 0 1.5px #ffd696f2,0 0 6px 2px #ff9e3ce6,0 0 26px 6px #ff7a1c99,0 0 90px 24px #ff621047,inset 0 0 34px #ff7a1c52,0 0 0 200vmax #000000b8}.sh-profile.no-hole.is-in:before,html:not(.gl-on) :is([data-overlay=profile],[data-overlay=newsletter]).is-in:before{opacity:1;transform:translate(-50%,-50%)}.sh-profile__hole{width:100%;height:100%;position:absolute;inset:0}.sh-profile{--wr:max(5px, min(20px, calc(10 * 100vw / 390)))}@media (min-width:650px){.sh-profile{--wr:max(5px, min(20px, calc(10 * 100vw / 1500)))}}.sh-profile__panel{width:max(min(88vw, 460px), calc(42 * var(--wr)));pointer-events:none;font-family:var(--type-sans);font-weight:400;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%)}.sh-profile__inner{left:calc(2 * var(--wr));right:calc(2 * var(--wr));text-align:center;color:#fff;flex-direction:column;align-items:center;display:flex;position:absolute;top:50%;transform:translateY(-50%)}.sh-profile__inner:before{content:"";inset:calc(-9 * var(--wr)) calc(-13 * var(--wr));z-index:-1;opacity:0;background:radial-gradient(closest-side,#000c 50%,#00000080 75%,#0000);transition:opacity .7s cubic-bezier(0,0,.2,1);position:absolute}.sh-profile.is-in .sh-profile__inner:before{opacity:1}.sh-profile__text{max-width:max(300px, calc(35 * var(--wr)));font-size:var(--type-body);line-height:var(--type-body-leading);letter-spacing:var(--type-body-tracking);text-shadow:0 0 .75em #000000d9;margin:0}.sh-profile__label{font-size:var(--type-label);line-height:var(--type-label-leading);letter-spacing:var(--type-label-tracking);text-transform:uppercase;color:inherit;text-shadow:0 0 .75em #000000d9;margin:0;font-weight:500;text-decoration:none}a.sh-profile__label{pointer-events:auto;display:block}.sh-profile__label>span{opacity:.6}.sh-profile__gap{margin-top:calc(2.5 * var(--wr))}.sh-profile__links{justify-content:center;align-items:center;gap:calc(.8 * var(--wr)) calc(2 * var(--wr));flex-wrap:wrap;padding:0;list-style:none;display:flex}@media (min-width:650px){.sh-profile__panel{width:max(min(88vw, 560px), calc(60 * var(--wr)))}.sh-profile__text{max-width:max(440px, calc(45 * var(--wr)))}.sh-profile__gap{margin-top:calc(3 * var(--wr))}}.sh-reveal{opacity:0;transition:opacity .7s cubic-bezier(0,0,.2,1),transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s);transform:translateY(.6em)}.sh-profile.is-in .sh-reveal{opacity:1;transform:none}.sh-help{z-index:90;opacity:0;visibility:hidden;background:#0000008c;place-items:center;padding:24px;transition:opacity .2s,visibility .2s;display:grid;position:fixed;inset:0}.sh-help.is-open{opacity:1;visibility:visible}.sh-help__card{color:#f3f1ea;background:#111;border-radius:16px;width:min(420px,100%);padding:24px 26px;transition:transform .25s cubic-bezier(.22,1,.36,1);transform:translateY(8px);box-shadow:0 30px 80px #00000080}.sh-help.is-open .sh-help__card{transform:none}.sh-help__title{font-size:var(--type-label);line-height:var(--type-label-leading);letter-spacing:var(--type-label-tracking);text-transform:uppercase;color:#a8a49a;margin:0 0 14px;font-weight:600}.sh-help__list{font-size:var(--type-small);gap:8px;margin:0;display:grid}.sh-help__list+.sh-help__list:not(:empty){border-top:1px solid #ffffff1a;margin-top:14px;padding-top:14px}.sh-help__list>div{grid-template-columns:64px 1fr;align-items:center;display:grid}.sh-help__list dt,.sh-help__list dd{margin:0}.sh-key{--base:#d4d4d4;--h:#fff6;color:#313131;background:linear-gradient(135deg, #ffffff1a, transparent 60%, #0000001a), conic-gradient(from 135deg, transparent, var(--h)), conic-gradient(from 225deg, transparent, var(--h)), conic-gradient(from 45deg, transparent, var(--h)), conic-gradient(from -45deg, var(--h), transparent), var(--base);border-radius:10px;place-items:center;padding:4px;transition:transform .12s,box-shadow .12s;display:inline-grid;box-shadow:0 0 1.6px #0000001a,0 0 16px #0000001a}.sh-key:after{content:var(--value);min-width:14px;font:600 var(--type-small) / 1 var(--type-sans);text-align:center;text-shadow:1px 1px #fff;background:radial-gradient(50% 50%,#00000014,#0000),#f7f7f7;border-radius:7px;padding:7px 10px;box-shadow:-1px -1px #0000000a,1px 1px #fff}.sh-key--sm{border-radius:8px;padding:3px}.sh-key--sm:after{min-width:10px;font-size:var(--type-label);border-radius:6px;padding:5px 7px}:root{--sh-keymap-clear:60px}.sh-keymap{left:calc(12px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));z-index:74;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none;background:0 0;border:0;align-items:center;gap:9px;padding:0;display:flex;position:fixed}.sh-keymap.is-dragging{cursor:grabbing}.sh-keymap__label{font:600 var(--type-label) / 1 var(--type-sans);letter-spacing:var(--type-label-tracking);text-transform:uppercase;color:#fff;mix-blend-mode:difference}.sh-keymap:hover .sh-key,.sh-keymap[aria-expanded=true] .sh-key{transform:translateY(1px);box-shadow:0 0 1px #00000026,0 0 6px #0000001f}@media (max-width:767px),(pointer:coarse){:root{--sh-keymap-clear:0px}.sh-keymap{display:none}}.sh-keymap:focus-visible{outline-offset:4px;border-radius:12px;outline:2px solid #ffcf4a}@media (prefers-reduced-motion:reduce){.sh-menu__mover,.sh-reveal,.sh-help,.sh-help__card{transition:none}}}@layer utilities{.sh\:sr-only{clip-path:inset(50%);white-space:nowrap;border-width:0;width:1px;height:1px;margin:-1px;padding:0;position:absolute;overflow:hidden}.sh\:bg-black{background-color:var(--sh-color-black)}.sh\:bg-white{background-color:var(--sh-color-white)}.sh\:text-black{color:var(--sh-color-black)}.sh\:text-white{color:var(--sh-color-white)}}@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/InterVariable.woff2)format("woff2-variations")}</style>
+  <script type="module" src="/shell.js"></script>
+  <script type="module" src="/apps.js"></script>
+</head>
+<body>
+<div class="pointer-events-none absolute inset-x-0 bottom-0 z-10 mx-auto flex h-[calc(100dvh-60px)] max-w-[calc(100vw-2rem)] justify-center px-16">
+  <div class="absolute inset-x-0 z-10 mx-auto flex w-full max-w-1600 flex-col gap-9">
+    <div class="m-auto flex w-full justify-between gap-20" data-section-name="heading">
+      <h1 class="headline1 pointer-events-auto mt-[28px] text-black/60 transition-[opacity,visibility] duration-500" style="opacity:.01" data-title>Small apps from Black Bao Studio.<br />For Mac, iPhone, iPad and Android, the browser, and the terminal.</h1>
+    </div>
+    <div class="pointer-events-none absolute inset-y-0 left-20 z-10 flex h-[calc(100dvh-60px)] items-center wall:min-h-500">
+      <div class="details-overlay w-255" data-details-overlay><div class="absolute hidden -translate-y-100 opacity-0 pointer-events-none" data-detail="zooclips" aria-hidden="true">
+  <div class="duration-400 opacity-0 transition-opacity" data-detail-body>
+    <h2 class="mb-11 text-lead text-black opacity-0" id="album-detail-title-zooclips" data-detail-title>ZooClips</h2>
+    <p class="headline2 text-black" id="album-detail-description-zooclips" data-detail-text>Remembers what you copy, so you can paste it again later. Runs on Macs with macOS 26 or later, from the menu bar. Free on the Mac App Store.</p>
+  </div>
+</div><div class="absolute hidden -translate-y-100 opacity-0 pointer-events-none" data-detail="zoostats" aria-hidden="true">
+  <div class="duration-400 opacity-0 transition-opacity" data-detail-body>
+    <h2 class="mb-11 text-lead text-black opacity-0" id="album-detail-title-zoostats" data-detail-title>ZooStats</h2>
+    <p class="headline2 text-black" id="album-detail-description-zoostats" data-detail-text>CPU, GPU, memory and network in the menu bar, as a number or a running animal. Runs on Apple silicon and Intel Macs with macOS 14 or later, from the menu bar, in English. Free on the Mac App Store.</p>
+  </div>
+</div><div class="absolute hidden -translate-y-100 opacity-0 pointer-events-none" data-detail="sweepic" aria-hidden="true">
+  <div class="duration-400 opacity-0 transition-opacity" data-detail-body>
+    <h2 class="mb-11 text-lead text-black opacity-0" id="album-detail-title-sweepic" data-detail-title>Sweepic</h2>
+    <p class="headline2 text-black" id="album-detail-description-sweepic" data-detail-text>One photo, one decision. Swipe right to keep it, left to bin it. Runs on iPhone and iPad with iOS or iPadOS 18 or later. Free on the App Store.</p>
+  </div>
+</div><div class="absolute hidden -translate-y-100 opacity-0 pointer-events-none" data-detail="lazyaws" aria-hidden="true">
+  <div class="duration-400 opacity-0 transition-opacity" data-detail-body>
+    <h2 class="mb-11 text-lead text-black opacity-0" id="album-detail-title-lazyaws" data-detail-title>lazyaws</h2>
+    <p class="headline2 text-black" id="album-detail-description-lazyaws" data-detail-text>A keyboard-driven terminal UI for AWS, read-only unless you ask for writes. Runs in the terminal on macOS and Linux through Homebrew, and on Windows from the release archives. Open source on GitHub.</p>
+  </div>
+</div><div class="absolute hidden -translate-y-100 opacity-0 pointer-events-none" data-detail="typstmd" aria-hidden="true">
+  <div class="duration-400 opacity-0 transition-opacity" data-detail-body>
+    <h2 class="mb-11 text-lead text-black opacity-0" id="album-detail-title-typstmd" data-detail-title>typstmd</h2>
+    <p class="headline2 text-black" id="album-detail-description-typstmd" data-detail-text>Markdown in, a typeset PDF out, compiled in your own browser tab. Nothing is uploaded. Runs in any modern browser at noelruault.github.io/typstmd, with the Typst compiler as WebAssembly, and from the shell with Pandoc and Typst. Open source on GitHub.</p>
+  </div>
+</div><div class="absolute hidden -translate-y-100 opacity-0 pointer-events-none" data-detail="planechat" aria-hidden="true">
+  <div class="duration-400 opacity-0 transition-opacity" data-detail-body>
+    <h2 class="mb-11 text-lead text-black opacity-0" id="album-detail-title-planechat" data-detail-title>PlaneChat</h2>
+    <p class="headline2 text-black" id="album-detail-description-planechat" data-detail-text>Chat with the people around you when there is no internet, phone to phone over Bluetooth and Wi-Fi. Runs on iPhone with iOS 18 or later and on phones with Android 12 or later. Both apps support English and Spanish. Free on the App Store for iPhone.</p>
+  </div>
+</div><div class="absolute hidden -translate-y-100 opacity-0 pointer-events-none" data-detail="genogram" aria-hidden="true">
+  <div class="duration-400 opacity-0 transition-opacity" data-detail-body>
+    <h2 class="mb-11 text-lead text-black opacity-0" id="album-detail-title-genogram" data-detail-title>Genogram</h2>
+    <p class="headline2 text-black" id="album-detail-description-genogram" data-detail-text>Genograms of families, friends and teams: draw on the canvas or write the plain text, and both edit the same file. Runs on Apple silicon and Intel Macs with macOS 15 or later. Coming to the Mac App Store as Genogram Studio, €4.99 once, with no subscription and no in-app purchases.</p>
+  </div>
+</div><div class="absolute hidden -translate-y-100 opacity-0 pointer-events-none" data-detail="recorder-osx" aria-hidden="true">
+  <div class="duration-400 opacity-0 transition-opacity" data-detail-body>
+    <h2 class="mb-11 text-lead text-black opacity-0" id="album-detail-title-recorder-osx" data-detail-title>recorder-osx</h2>
+    <p class="headline2 text-black" id="album-detail-description-recorder-osx" data-detail-text>Records what your Mac is playing, per app, straight to a file, while you keep hearing it. Built for Macs with macOS 14.2 or later and tested on macOS 26 and 27, from the menu bar, in English, Spanish, German and Japanese. Not released yet: coming soon.</p>
+  </div>
+</div></div>
+    </div>
+    <div class="details-overlay pointer-events-none fixed top-0 -left-200 z-9 hidden h-screen w-400 rounded-[50%] bg-[#e5e5e5] opacity-0 blur-3xl transition-opacity duration-700 md:block 2xl:hidden" aria-hidden="true" data-glow></div>
+  </div>
+</div>
+<main id="main-content" tabindex="-1" class="h-dvh w-full wall:min-h-500" aria-label="Black Bao Studio apps">
+  <div class="relative size-full" data-canvas>
+    <canvas class="block size-full opacity-0 transition-opacity duration-1000" data-gl aria-label="A wall of records, one per app" role="img"></canvas>
+    <div class="pointer-events-none absolute inset-0 overflow-hidden" data-overlay>
+      <div class="pointer-events-none absolute left-0 top-0 z-10 flex items-center justify-center gap-6 pt-12 opacity-0 transition-[opacity,visibility] duration-300 [&.is-on]:pointer-events-auto" data-album-id="zooclips" data-hover-buttons>
+  <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zooclips/id6809502834" id="open-button-zooclips" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Open ZooClips on Mac App Store">Open</a>
+  <button type="button" id="details-button-zooclips" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto cursor-pointer bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Details for ZooClips" data-details="zooclips">Details</button>
+</div>
+      <div class="pointer-events-none absolute left-0 top-0 z-10 flex items-center justify-center gap-6 pt-12 opacity-0 transition-[opacity,visibility] duration-300 [&.is-on]:pointer-events-auto" data-album-id="zoostats" data-hover-buttons>
+  <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zoostats/id6788886397" id="open-button-zoostats" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Open ZooStats on Mac App Store">Open</a>
+  <button type="button" id="details-button-zoostats" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto cursor-pointer bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Details for ZooStats" data-details="zoostats">Details</button>
+</div>
+      <div class="pointer-events-none absolute left-0 top-0 z-10 flex items-center justify-center gap-6 pt-12 opacity-0 transition-[opacity,visibility] duration-300 [&.is-on]:pointer-events-auto" data-album-id="sweepic" data-hover-buttons>
+  <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6808285003" id="open-button-sweepic" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Open Sweepic on App Store">Open</a>
+  <button type="button" id="details-button-sweepic" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto cursor-pointer bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Details for Sweepic" data-details="sweepic">Details</button>
+</div>
+      <div class="pointer-events-none absolute left-0 top-0 z-10 flex items-center justify-center gap-6 pt-12 opacity-0 transition-[opacity,visibility] duration-300 [&.is-on]:pointer-events-auto" data-album-id="lazyaws" data-hover-buttons>
+  <a target="_blank" rel="noopener" href="https://github.com/noelruault/lazyaws" id="open-button-lazyaws" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Open lazyaws on GitHub">Open</a>
+  <button type="button" id="details-button-lazyaws" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto cursor-pointer bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Details for lazyaws" data-details="lazyaws">Details</button>
+</div>
+      <div class="pointer-events-none absolute left-0 top-0 z-10 flex items-center justify-center gap-6 pt-12 opacity-0 transition-[opacity,visibility] duration-300 [&.is-on]:pointer-events-auto" data-album-id="typstmd" data-hover-buttons>
+  <a target="_blank" rel="noopener" href="https://noelruault.github.io/typstmd/" id="open-button-typstmd" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Open typstmd on the web">Open</a>
+  <button type="button" id="details-button-typstmd" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto cursor-pointer bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Details for typstmd" data-details="typstmd">Details</button>
+</div>
+      <div class="pointer-events-none absolute left-0 top-0 z-10 flex items-center justify-center gap-6 pt-12 opacity-0 transition-[opacity,visibility] duration-300 [&.is-on]:pointer-events-auto" data-album-id="planechat" data-hover-buttons>
+  <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6821333525" id="open-button-planechat" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Open PlaneChat on App Store">Open</a>
+  <button type="button" id="details-button-planechat" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto cursor-pointer bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Details for PlaneChat" data-details="planechat">Details</button>
+</div>
+      <div class="pointer-events-none absolute left-0 top-0 z-10 flex items-center justify-center gap-6 pt-12 opacity-0 transition-[opacity,visibility] duration-300 [&.is-on]:pointer-events-auto" data-album-id="genogram" data-hover-buttons>
+  <a target="_blank" rel="noopener" href="/apps/genogram/" id="open-button-genogram" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Open Genogram on blackbao.studio">Open</a>
+  <button type="button" id="details-button-genogram" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto cursor-pointer bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Details for Genogram" data-details="genogram">Details</button>
+</div>
+      <div class="pointer-events-none absolute left-0 top-0 z-10 flex items-center justify-center gap-6 pt-12 opacity-0 transition-[opacity,visibility] duration-300 [&.is-on]:pointer-events-auto" data-album-id="recorder-osx" data-hover-buttons>
+  <a href="mailto:contact@blackbao.studio?subject=recorder-osx" id="open-button-recorder-osx" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Open recorder-osx on email">Open</a>
+  <button type="button" id="details-button-recorder-osx" class="whitespace-nowrap px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] rounded-full no-underline text-small leading-[0.8] transition-[background-color,opacity] duration-300 pointer-events-auto cursor-pointer bg-white/70 text-black backdrop-blur-sm hover:bg-white focus-visible:bg-white" aria-label="Details for recorder-osx" data-details="recorder-osx">Details</button>
+</div>
+      <div class="pointer-events-none invisible absolute z-10 flex w-full translate-y-10 justify-center gap-6 opacity-0" style="transition:transform .5s ease-out,opacity .5s ease-out,visibility .5s ease-out" data-active-open="zooclips">
+  <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zooclips/id6809502834" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-black text-[#b9b9b9]" aria-label="Open ZooClips on Mac App Store" aria-describedby="album-detail-description-zooclips">Open</a>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Flip ZooClips to see the back" data-flip>Flip</button>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Liner notes for ZooClips: what it solves and how it is used" data-notes="zooclips">Notes</button>
+</div>
+      <div class="pointer-events-none invisible absolute z-10 flex w-full translate-y-10 justify-center gap-6 opacity-0" style="transition:transform .5s ease-out,opacity .5s ease-out,visibility .5s ease-out" data-active-open="zoostats">
+  <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zoostats/id6788886397" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-black text-[#b9b9b9]" aria-label="Open ZooStats on Mac App Store" aria-describedby="album-detail-description-zoostats">Open</a>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Flip ZooStats to see the back" data-flip>Flip</button>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Liner notes for ZooStats: what it solves and how it is used" data-notes="zoostats">Notes</button>
+</div>
+      <div class="pointer-events-none invisible absolute z-10 flex w-full translate-y-10 justify-center gap-6 opacity-0" style="transition:transform .5s ease-out,opacity .5s ease-out,visibility .5s ease-out" data-active-open="sweepic">
+  <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6808285003" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-black text-[#b9b9b9]" aria-label="Open Sweepic on App Store" aria-describedby="album-detail-description-sweepic">Open</a>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Flip Sweepic to see the back" data-flip>Flip</button>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Liner notes for Sweepic: what it solves and how it is used" data-notes="sweepic">Notes</button>
+</div>
+      <div class="pointer-events-none invisible absolute z-10 flex w-full translate-y-10 justify-center gap-6 opacity-0" style="transition:transform .5s ease-out,opacity .5s ease-out,visibility .5s ease-out" data-active-open="lazyaws">
+  <a target="_blank" rel="noopener" href="https://github.com/noelruault/lazyaws" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-black text-[#b9b9b9]" aria-label="Open lazyaws on GitHub" aria-describedby="album-detail-description-lazyaws">Open</a>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Flip lazyaws to see the back" data-flip>Flip</button>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Liner notes for lazyaws: what it solves and how it is used" data-notes="lazyaws">Notes</button>
+</div>
+      <div class="pointer-events-none invisible absolute z-10 flex w-full translate-y-10 justify-center gap-6 opacity-0" style="transition:transform .5s ease-out,opacity .5s ease-out,visibility .5s ease-out" data-active-open="typstmd">
+  <a target="_blank" rel="noopener" href="https://noelruault.github.io/typstmd/" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-black text-[#b9b9b9]" aria-label="Open typstmd on the web" aria-describedby="album-detail-description-typstmd">Open</a>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Flip typstmd to see the back" data-flip>Flip</button>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Liner notes for typstmd: what it solves and how it is used" data-notes="typstmd">Notes</button>
+</div>
+      <div class="pointer-events-none invisible absolute z-10 flex w-full translate-y-10 justify-center gap-6 opacity-0" style="transition:transform .5s ease-out,opacity .5s ease-out,visibility .5s ease-out" data-active-open="planechat">
+  <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6821333525" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-black text-[#b9b9b9]" aria-label="Open PlaneChat on App Store" aria-describedby="album-detail-description-planechat">Open</a>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Flip PlaneChat to see the back" data-flip>Flip</button>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Liner notes for PlaneChat: what it solves and how it is used" data-notes="planechat">Notes</button>
+</div>
+      <div class="pointer-events-none invisible absolute z-10 flex w-full translate-y-10 justify-center gap-6 opacity-0" style="transition:transform .5s ease-out,opacity .5s ease-out,visibility .5s ease-out" data-active-open="genogram">
+  <a target="_blank" rel="noopener" href="/apps/genogram/" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-black text-[#b9b9b9]" aria-label="Open Genogram on blackbao.studio" aria-describedby="album-detail-description-genogram">Open</a>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Flip Genogram to see the back" data-flip>Flip</button>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Liner notes for Genogram: what it solves and how it is used" data-notes="genogram">Notes</button>
+</div>
+      <div class="pointer-events-none invisible absolute z-10 flex w-full translate-y-10 justify-center gap-6 opacity-0" style="transition:transform .5s ease-out,opacity .5s ease-out,visibility .5s ease-out" data-active-open="recorder-osx">
+  <a href="mailto:contact@blackbao.studio?subject=recorder-osx" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-black text-[#b9b9b9]" aria-label="Open recorder-osx on email" aria-describedby="album-detail-description-recorder-osx">Open</a>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Flip recorder-osx to see the back" data-flip>Flip</button>
+  <button type="button" class="pointer-events-auto inline-block cursor-pointer rounded-full px-[clamp(10px,1.2vw,14px)] py-[clamp(8px,1.03vw,12px)] text-small no-underline transition-colors duration-300 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black bg-white/70 text-black backdrop-blur-sm" aria-label="Liner notes for recorder-osx: what it solves and how it is used" data-notes="recorder-osx">Notes</button>
+</div>
+    </div>
+  </div>
+  <div class="pointer-events-none absolute right-20 top-1/2 z-10 block h-140 w-6 -translate-y-1/2 rounded-full bg-[#BDBBBF] transition-[opacity,visibility] duration-500 ease-out wall:hidden" style="opacity:0;visibility:hidden" role="progressbar" aria-label="Record" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0" data-progress>
+    <span class="absolute bottom-0 h-25 w-full rounded-full bg-black transition-transform duration-300 ease-out" data-progress-thumb></span>
+  </div>
+  <section class="fixed inset-x-0 top-[160px] bottom-0 z-10 hidden overflow-y-auto overscroll-contain px-16 [mask-image:linear-gradient(to_bottom,transparent,#000_28px)]" data-fallback aria-label="Apps">
+  <ul class="mx-auto grid max-w-1080 gap-x-24 gap-y-48 pt-28 pb-80 md:grid-cols-2">
+    <li>
+      <div class="relative mb-20 aspect-square w-[min(68%,260px)]" aria-hidden="true">
+        <span class="absolute inset-y-[3%] left-[24%] aspect-square rounded-full shadow-[0_6px_18px_rgb(0_0_0/0.25)]" style="background:radial-gradient(circle,#e6e3cc 0 17%,#0a0a0a 17.5% 19%,transparent 19.5%),repeating-radial-gradient(circle,#141414 0 1.5px,#202020 1.5px 3px)"></span>
+        <img src="/apps/zooclips/cover.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" class="relative block size-full rounded-[3px] shadow-[0_10px_28px_rgb(0_0_0/0.22)]" />
+      </div>
+      <p class="text-label text-black/60">macOS 26+ · Menu bar app</p>
+      <h2 class="mb-8 text-lead text-black">ZooClips</h2>
+      <p class="headline2 mb-16 max-w-[36ch] text-black/80">Remembers what you copy, so you can paste it again later. Runs on Macs with macOS 26 or later, from the menu bar. Free on the Mac App Store.</p>
+      <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zooclips/id6809502834" class="inline-block rounded-full bg-black px-16 py-10 text-small text-white no-underline">Mac App Store</a>
+    </li>
+    <li>
+      <div class="relative mb-20 aspect-square w-[min(68%,260px)]" aria-hidden="true">
+        <span class="absolute inset-y-[3%] left-[24%] aspect-square rounded-full shadow-[0_6px_18px_rgb(0_0_0/0.25)]" style="background:radial-gradient(circle,#121726 0 17%,#0a0a0a 17.5% 19%,transparent 19.5%),repeating-radial-gradient(circle,#141414 0 1.5px,#202020 1.5px 3px)"></span>
+        <img src="/apps/zoostats/cover.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" class="relative block size-full rounded-[3px] shadow-[0_10px_28px_rgb(0_0_0/0.22)]" />
+      </div>
+      <p class="text-label text-black/60">macOS 14+ · Menu bar app</p>
+      <h2 class="mb-8 text-lead text-black">ZooStats</h2>
+      <p class="headline2 mb-16 max-w-[36ch] text-black/80">CPU, GPU, memory and network in the menu bar, as a number or a running animal. Runs on Apple silicon and Intel Macs with macOS 14 or later, from the menu bar, in English. Free on the Mac App Store.</p>
+      <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zoostats/id6788886397" class="inline-block rounded-full bg-black px-16 py-10 text-small text-white no-underline">Mac App Store</a>
+    </li>
+    <li>
+      <div class="relative mb-20 aspect-square w-[min(68%,260px)]" aria-hidden="true">
+        <span class="absolute inset-y-[3%] left-[24%] aspect-square rounded-full shadow-[0_6px_18px_rgb(0_0_0/0.25)]" style="background:radial-gradient(circle,#b47ae6 0 17%,#0a0a0a 17.5% 19%,transparent 19.5%),repeating-radial-gradient(circle,#141414 0 1.5px,#202020 1.5px 3px)"></span>
+        <img src="/apps/sweepic/cover.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" class="relative block size-full rounded-[3px] shadow-[0_10px_28px_rgb(0_0_0/0.22)]" />
+      </div>
+      <p class="text-label text-black/60">iOS 18+ · iPhone and iPad</p>
+      <h2 class="mb-8 text-lead text-black">Sweepic</h2>
+      <p class="headline2 mb-16 max-w-[36ch] text-black/80">One photo, one decision. Swipe right to keep it, left to bin it. Runs on iPhone and iPad with iOS or iPadOS 18 or later. Free on the App Store.</p>
+      <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6808285003" class="inline-block rounded-full bg-black px-16 py-10 text-small text-white no-underline">App Store</a>
+    </li>
+    <li>
+      <div class="relative mb-20 aspect-square w-[min(68%,260px)]" aria-hidden="true">
+        <span class="absolute inset-y-[3%] left-[24%] aspect-square rounded-full shadow-[0_6px_18px_rgb(0_0_0/0.25)]" style="background:radial-gradient(circle,#0b0d0c 0 17%,#0a0a0a 17.5% 19%,transparent 19.5%),repeating-radial-gradient(circle,#141414 0 1.5px,#202020 1.5px 3px)"></span>
+        <img src="/apps/lazyaws/cover.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" class="relative block size-full rounded-[3px] shadow-[0_10px_28px_rgb(0_0_0/0.22)]" />
+      </div>
+      <p class="text-label text-black/60">macOS · Linux · Windows · Terminal app</p>
+      <h2 class="mb-8 text-lead text-black">lazyaws</h2>
+      <p class="headline2 mb-16 max-w-[36ch] text-black/80">A keyboard-driven terminal UI for AWS, read-only unless you ask for writes. Runs in the terminal on macOS and Linux through Homebrew, and on Windows from the release archives. Open source on GitHub.</p>
+      <a target="_blank" rel="noopener" href="https://github.com/noelruault/lazyaws" class="inline-block rounded-full bg-black px-16 py-10 text-small text-white no-underline">GitHub</a>
+    </li>
+    <li>
+      <div class="relative mb-20 aspect-square w-[min(68%,260px)]" aria-hidden="true">
+        <span class="absolute inset-y-[3%] left-[24%] aspect-square rounded-full shadow-[0_6px_18px_rgb(0_0_0/0.25)]" style="background:radial-gradient(circle,#f4f1e8 0 17%,#0a0a0a 17.5% 19%,transparent 19.5%),repeating-radial-gradient(circle,#141414 0 1.5px,#202020 1.5px 3px)"></span>
+        <img src="/apps/typstmd/cover.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" class="relative block size-full rounded-[3px] shadow-[0_10px_28px_rgb(0_0_0/0.22)]" />
+      </div>
+      <p class="text-label text-black/60">Browser · CLI · Web app</p>
+      <h2 class="mb-8 text-lead text-black">typstmd</h2>
+      <p class="headline2 mb-16 max-w-[36ch] text-black/80">Markdown in, a typeset PDF out, compiled in your own browser tab. Nothing is uploaded. Runs in any modern browser at noelruault.github.io/typstmd, with the Typst compiler as WebAssembly, and from the shell with Pandoc and Typst. Open source on GitHub.</p>
+      <a target="_blank" rel="noopener" href="https://noelruault.github.io/typstmd/" class="inline-block rounded-full bg-black px-16 py-10 text-small text-white no-underline">the web</a>
+    </li>
+    <li>
+      <div class="relative mb-20 aspect-square w-[min(68%,260px)]" aria-hidden="true">
+        <span class="absolute inset-y-[3%] left-[24%] aspect-square rounded-full shadow-[0_6px_18px_rgb(0_0_0/0.25)]" style="background:radial-gradient(circle,#1b2c9a 0 17%,#0a0a0a 17.5% 19%,transparent 19.5%),repeating-radial-gradient(circle,#141414 0 1.5px,#202020 1.5px 3px)"></span>
+        <img src="/apps/planechat/cover.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" class="relative block size-full rounded-[3px] shadow-[0_10px_28px_rgb(0_0_0/0.22)]" />
+      </div>
+      <p class="text-label text-black/60">iOS 18+ · Android 12+ · Mobile app</p>
+      <h2 class="mb-8 text-lead text-black">PlaneChat</h2>
+      <p class="headline2 mb-16 max-w-[36ch] text-black/80">Chat with the people around you when there is no internet, phone to phone over Bluetooth and Wi-Fi. Runs on iPhone with iOS 18 or later and on phones with Android 12 or later. Both apps support English and Spanish. Free on the App Store for iPhone.</p>
+      <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6821333525" class="inline-block rounded-full bg-black px-16 py-10 text-small text-white no-underline">App Store</a>
+    </li>
+    <li>
+      <div class="relative mb-20 aspect-square w-[min(68%,260px)]" aria-hidden="true">
+        <span class="absolute inset-y-[3%] left-[24%] aspect-square rounded-full shadow-[0_6px_18px_rgb(0_0_0/0.25)]" style="background:radial-gradient(circle,#f3f4f7 0 17%,#0a0a0a 17.5% 19%,transparent 19.5%),repeating-radial-gradient(circle,#141414 0 1.5px,#202020 1.5px 3px)"></span>
+        <img src="/apps/genogram/cover.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" class="relative block size-full rounded-[3px] shadow-[0_10px_28px_rgb(0_0_0/0.22)]" />
+      </div>
+      <p class="text-label text-black/60">macOS 15+ · Mac app</p>
+      <h2 class="mb-8 text-lead text-black">Genogram</h2>
+      <p class="headline2 mb-16 max-w-[36ch] text-black/80">Genograms of families, friends and teams: draw on the canvas or write the plain text, and both edit the same file. Runs on Apple silicon and Intel Macs with macOS 15 or later. Coming to the Mac App Store as Genogram Studio, €4.99 once, with no subscription and no in-app purchases.</p>
+      <a target="_blank" rel="noopener" href="/apps/genogram/" class="inline-block rounded-full bg-black px-16 py-10 text-small text-white no-underline">blackbao.studio</a>
+    </li>
+    <li>
+      <div class="relative mb-20 aspect-square w-[min(68%,260px)]" aria-hidden="true">
+        <span class="absolute inset-y-[3%] left-[24%] aspect-square rounded-full shadow-[0_6px_18px_rgb(0_0_0/0.25)]" style="background:radial-gradient(circle,#121317 0 17%,#0a0a0a 17.5% 19%,transparent 19.5%),repeating-radial-gradient(circle,#141414 0 1.5px,#202020 1.5px 3px)"></span>
+        <img src="/apps/recorder-osx/cover.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" class="relative block size-full rounded-[3px] shadow-[0_10px_28px_rgb(0_0_0/0.22)]" />
+      </div>
+      <p class="text-label text-black/60">macOS 14.2+ · Menu bar app</p>
+      <h2 class="mb-8 text-lead text-black">recorder-osx</h2>
+      <p class="headline2 mb-16 max-w-[36ch] text-black/80">Records what your Mac is playing, per app, straight to a file, while you keep hearing it. Built for Macs with macOS 14.2 or later and tested on macOS 26 and 27, from the menu bar, in English, Spanish, German and Japanese. Not released yet: coming soon.</p>
+      <a href="mailto:contact@blackbao.studio?subject=recorder-osx" class="inline-block rounded-full bg-black px-16 py-10 text-small text-white no-underline">email</a>
+    </li>
+  </ul>
+</section>
+<noscript><style>[data-fallback]{display:block!important}[data-list],[data-canvas]{display:none!important}[data-section-name="heading"] [data-title]{opacity:1!important}</style></noscript>
+  <div class="absolute mx-auto w-[calc(100vw-2rem)] px-16">
+    <nav class="absolute inset-x-16 bottom-5 z-10 mx-auto w-full max-w-1600 phone:overflow-hidden transition-[opacity,visibility] duration-500 wall:bottom-[max(--spacing(25),var(--sh-keymap-clear,0px))] wall:border-t wall:border-solid wall:border-black/10" style="opacity:0;visibility:hidden" aria-label="Apps" data-list>
+      <div class="m-auto hidden max-w-1280 flex-wrap justify-between gap-x-5 gap-y-15 px-0 pt-20 wall:flex wall:px-10 lg:max-w-1080 2xl:max-w-1280" data-desktop-list><button type="button" id="album-list-item-zooclips" class="group/album-li block w-max min-w-117 cursor-pointer text-left" data-list-item="zooclips">
+  <span class="inline-block">
+    <span class="block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">macOS 26+</span>
+    <span class="mb-3 block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">Menu bar app</span>
+    <span class="block text-lead text-black after:block after:h-1 after:bg-black after:opacity-0 after:transition-opacity after:duration-500 after:content-[''] group-hover/album-li:after:opacity-100">ZooClips</span>
+  </span>
+</button><button type="button" id="album-list-item-zoostats" class="group/album-li block w-max min-w-117 cursor-pointer text-left" data-list-item="zoostats">
+  <span class="inline-block">
+    <span class="block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">macOS 14+</span>
+    <span class="mb-3 block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">Menu bar app</span>
+    <span class="block text-lead text-black after:block after:h-1 after:bg-black after:opacity-0 after:transition-opacity after:duration-500 after:content-[''] group-hover/album-li:after:opacity-100">ZooStats</span>
+  </span>
+</button><button type="button" id="album-list-item-sweepic" class="group/album-li block w-max min-w-117 cursor-pointer text-left" data-list-item="sweepic">
+  <span class="inline-block">
+    <span class="block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">iOS 18+</span>
+    <span class="mb-3 block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">iPhone and iPad</span>
+    <span class="block text-lead text-black after:block after:h-1 after:bg-black after:opacity-0 after:transition-opacity after:duration-500 after:content-[''] group-hover/album-li:after:opacity-100">Sweepic</span>
+  </span>
+</button><button type="button" id="album-list-item-lazyaws" class="group/album-li block w-max min-w-117 cursor-pointer text-left" data-list-item="lazyaws">
+  <span class="inline-block">
+    <span class="block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">macOS · Linux · Windows</span>
+    <span class="mb-3 block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">Terminal app</span>
+    <span class="block text-lead text-black after:block after:h-1 after:bg-black after:opacity-0 after:transition-opacity after:duration-500 after:content-[''] group-hover/album-li:after:opacity-100">lazyaws</span>
+  </span>
+</button><button type="button" id="album-list-item-typstmd" class="group/album-li block w-max min-w-117 cursor-pointer text-left" data-list-item="typstmd">
+  <span class="inline-block">
+    <span class="block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">Browser · CLI</span>
+    <span class="mb-3 block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">Web app</span>
+    <span class="block text-lead text-black after:block after:h-1 after:bg-black after:opacity-0 after:transition-opacity after:duration-500 after:content-[''] group-hover/album-li:after:opacity-100">typstmd</span>
+  </span>
+</button><button type="button" id="album-list-item-planechat" class="group/album-li block w-max min-w-117 cursor-pointer text-left" data-list-item="planechat">
+  <span class="inline-block">
+    <span class="block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">iOS 18+ · Android 12+</span>
+    <span class="mb-3 block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">Mobile app</span>
+    <span class="block text-lead text-black after:block after:h-1 after:bg-black after:opacity-0 after:transition-opacity after:duration-500 after:content-[''] group-hover/album-li:after:opacity-100">PlaneChat</span>
+  </span>
+</button><button type="button" id="album-list-item-genogram" class="group/album-li block w-max min-w-117 cursor-pointer text-left" data-list-item="genogram">
+  <span class="inline-block">
+    <span class="block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">macOS 15+</span>
+    <span class="mb-3 block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">Mac app</span>
+    <span class="block text-lead text-black after:block after:h-1 after:bg-black after:opacity-0 after:transition-opacity after:duration-500 after:content-[''] group-hover/album-li:after:opacity-100">Genogram</span>
+  </span>
+</button><button type="button" id="album-list-item-recorder-osx" class="group/album-li block w-max min-w-117 cursor-pointer text-left" data-list-item="recorder-osx">
+  <span class="inline-block">
+    <span class="block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">macOS 14.2+</span>
+    <span class="mb-3 block whitespace-nowrap text-label text-black/60 transition-colors duration-500 group-hover/album-li:text-black">Menu bar app</span>
+    <span class="block text-lead text-black after:block after:h-1 after:bg-black after:opacity-0 after:transition-opacity after:duration-500 after:content-[''] group-hover/album-li:after:opacity-100">recorder-osx</span>
+  </span>
+</button></div>
+      <div class="relative flex h-70 w-full items-center justify-center overflow-hidden wall:hidden" data-mobile-list><div class="absolute inset-x-0 hidden w-full items-center justify-between gap-2" data-mobile-row="zooclips">
+  <div class="transition-[opacity,visibility] duration-500" data-mobile-caption>
+    <p class="text-label text-black/60">macOS 26+ · Menu bar app</p>
+    <h2 class="text-lead text-black">ZooClips</h2>
+  </div>
+  <div class="flex items-center gap-12">
+    <button type="button" class="invisible absolute bottom-0 left-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-back aria-label="Back from ZooClips">Back</button>
+    <span class="relative">
+      <button type="button" class="rounded-full bg-white/40 px-16 py-14 text-small text-black transition-[opacity,visibility] duration-500" data-mobile-details aria-label="Details for ZooClips">Details</button>
+      <button type="button" class="invisible absolute right-0 top-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-notes data-notes="zooclips" aria-label="Liner notes for ZooClips">Notes</button>
+    </span>
+    <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zooclips/id6809502834" class="rounded-full bg-black px-16 py-14 text-small text-[#b9b9b9] no-underline" aria-label="Open ZooClips on Mac App Store">Open</a>
+  </div>
+</div><div class="absolute inset-x-0 hidden w-full items-center justify-between gap-2" data-mobile-row="zoostats">
+  <div class="transition-[opacity,visibility] duration-500" data-mobile-caption>
+    <p class="text-label text-black/60">macOS 14+ · Menu bar app</p>
+    <h2 class="text-lead text-black">ZooStats</h2>
+  </div>
+  <div class="flex items-center gap-12">
+    <button type="button" class="invisible absolute bottom-0 left-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-back aria-label="Back from ZooStats">Back</button>
+    <span class="relative">
+      <button type="button" class="rounded-full bg-white/40 px-16 py-14 text-small text-black transition-[opacity,visibility] duration-500" data-mobile-details aria-label="Details for ZooStats">Details</button>
+      <button type="button" class="invisible absolute right-0 top-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-notes data-notes="zoostats" aria-label="Liner notes for ZooStats">Notes</button>
+    </span>
+    <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zoostats/id6788886397" class="rounded-full bg-black px-16 py-14 text-small text-[#b9b9b9] no-underline" aria-label="Open ZooStats on Mac App Store">Open</a>
+  </div>
+</div><div class="absolute inset-x-0 hidden w-full items-center justify-between gap-2" data-mobile-row="sweepic">
+  <div class="transition-[opacity,visibility] duration-500" data-mobile-caption>
+    <p class="text-label text-black/60">iOS 18+ · iPhone and iPad</p>
+    <h2 class="text-lead text-black">Sweepic</h2>
+  </div>
+  <div class="flex items-center gap-12">
+    <button type="button" class="invisible absolute bottom-0 left-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-back aria-label="Back from Sweepic">Back</button>
+    <span class="relative">
+      <button type="button" class="rounded-full bg-white/40 px-16 py-14 text-small text-black transition-[opacity,visibility] duration-500" data-mobile-details aria-label="Details for Sweepic">Details</button>
+      <button type="button" class="invisible absolute right-0 top-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-notes data-notes="sweepic" aria-label="Liner notes for Sweepic">Notes</button>
+    </span>
+    <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6808285003" class="rounded-full bg-black px-16 py-14 text-small text-[#b9b9b9] no-underline" aria-label="Open Sweepic on App Store">Open</a>
+  </div>
+</div><div class="absolute inset-x-0 hidden w-full items-center justify-between gap-2" data-mobile-row="lazyaws">
+  <div class="transition-[opacity,visibility] duration-500" data-mobile-caption>
+    <p class="text-label text-black/60">macOS · Linux · Windows · Terminal app</p>
+    <h2 class="text-lead text-black">lazyaws</h2>
+  </div>
+  <div class="flex items-center gap-12">
+    <button type="button" class="invisible absolute bottom-0 left-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-back aria-label="Back from lazyaws">Back</button>
+    <span class="relative">
+      <button type="button" class="rounded-full bg-white/40 px-16 py-14 text-small text-black transition-[opacity,visibility] duration-500" data-mobile-details aria-label="Details for lazyaws">Details</button>
+      <button type="button" class="invisible absolute right-0 top-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-notes data-notes="lazyaws" aria-label="Liner notes for lazyaws">Notes</button>
+    </span>
+    <a target="_blank" rel="noopener" href="https://github.com/noelruault/lazyaws" class="rounded-full bg-black px-16 py-14 text-small text-[#b9b9b9] no-underline" aria-label="Open lazyaws on GitHub">Open</a>
+  </div>
+</div><div class="absolute inset-x-0 hidden w-full items-center justify-between gap-2" data-mobile-row="typstmd">
+  <div class="transition-[opacity,visibility] duration-500" data-mobile-caption>
+    <p class="text-label text-black/60">Browser · CLI · Web app</p>
+    <h2 class="text-lead text-black">typstmd</h2>
+  </div>
+  <div class="flex items-center gap-12">
+    <button type="button" class="invisible absolute bottom-0 left-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-back aria-label="Back from typstmd">Back</button>
+    <span class="relative">
+      <button type="button" class="rounded-full bg-white/40 px-16 py-14 text-small text-black transition-[opacity,visibility] duration-500" data-mobile-details aria-label="Details for typstmd">Details</button>
+      <button type="button" class="invisible absolute right-0 top-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-notes data-notes="typstmd" aria-label="Liner notes for typstmd">Notes</button>
+    </span>
+    <a target="_blank" rel="noopener" href="https://noelruault.github.io/typstmd/" class="rounded-full bg-black px-16 py-14 text-small text-[#b9b9b9] no-underline" aria-label="Open typstmd on the web">Open</a>
+  </div>
+</div><div class="absolute inset-x-0 hidden w-full items-center justify-between gap-2" data-mobile-row="planechat">
+  <div class="transition-[opacity,visibility] duration-500" data-mobile-caption>
+    <p class="text-label text-black/60">iOS 18+ · Android 12+ · Mobile app</p>
+    <h2 class="text-lead text-black">PlaneChat</h2>
+  </div>
+  <div class="flex items-center gap-12">
+    <button type="button" class="invisible absolute bottom-0 left-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-back aria-label="Back from PlaneChat">Back</button>
+    <span class="relative">
+      <button type="button" class="rounded-full bg-white/40 px-16 py-14 text-small text-black transition-[opacity,visibility] duration-500" data-mobile-details aria-label="Details for PlaneChat">Details</button>
+      <button type="button" class="invisible absolute right-0 top-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-notes data-notes="planechat" aria-label="Liner notes for PlaneChat">Notes</button>
+    </span>
+    <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6821333525" class="rounded-full bg-black px-16 py-14 text-small text-[#b9b9b9] no-underline" aria-label="Open PlaneChat on App Store">Open</a>
+  </div>
+</div><div class="absolute inset-x-0 hidden w-full items-center justify-between gap-2" data-mobile-row="genogram">
+  <div class="transition-[opacity,visibility] duration-500" data-mobile-caption>
+    <p class="text-label text-black/60">macOS 15+ · Mac app</p>
+    <h2 class="text-lead text-black">Genogram</h2>
+  </div>
+  <div class="flex items-center gap-12">
+    <button type="button" class="invisible absolute bottom-0 left-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-back aria-label="Back from Genogram">Back</button>
+    <span class="relative">
+      <button type="button" class="rounded-full bg-white/40 px-16 py-14 text-small text-black transition-[opacity,visibility] duration-500" data-mobile-details aria-label="Details for Genogram">Details</button>
+      <button type="button" class="invisible absolute right-0 top-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-notes data-notes="genogram" aria-label="Liner notes for Genogram">Notes</button>
+    </span>
+    <a target="_blank" rel="noopener" href="/apps/genogram/" class="rounded-full bg-black px-16 py-14 text-small text-[#b9b9b9] no-underline" aria-label="Open Genogram on blackbao.studio">Open</a>
+  </div>
+</div><div class="absolute inset-x-0 hidden w-full items-center justify-between gap-2" data-mobile-row="recorder-osx">
+  <div class="transition-[opacity,visibility] duration-500" data-mobile-caption>
+    <p class="text-label text-black/60">macOS 14.2+ · Menu bar app</p>
+    <h2 class="text-lead text-black">recorder-osx</h2>
+  </div>
+  <div class="flex items-center gap-12">
+    <button type="button" class="invisible absolute bottom-0 left-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-back aria-label="Back from recorder-osx">Back</button>
+    <span class="relative">
+      <button type="button" class="rounded-full bg-white/40 px-16 py-14 text-small text-black transition-[opacity,visibility] duration-500" data-mobile-details aria-label="Details for recorder-osx">Details</button>
+      <button type="button" class="invisible absolute right-0 top-0 rounded-full bg-white/40 px-16 py-14 text-small text-black opacity-0 transition-[opacity,visibility] duration-500" data-mobile-notes data-notes="recorder-osx" aria-label="Liner notes for recorder-osx">Notes</button>
+    </span>
+    <a href="mailto:contact@blackbao.studio?subject=recorder-osx" class="rounded-full bg-black px-16 py-14 text-small text-[#b9b9b9] no-underline" aria-label="Open recorder-osx on email">Open</a>
+  </div>
+</div></div>
+    </nav>
+  </div>
+</main>
+<aside class="notes-sheet fixed inset-y-0 right-0 z-[80] w-[min(100vw,540px)] border-l border-black/10 bg-[#f6f3ec] shadow-[-24px_0_60px_rgb(0_0_0/0.16)] phone:inset-x-0 phone:top-[12dvh] phone:w-auto phone:rounded-t-[22px] phone:border-l-0 phone:border-t" aria-label="Liner notes for ZooClips" data-notes-sheet="zooclips" inert>
+    <div class="h-full overflow-y-auto overscroll-contain px-28 pt-22 pb-56 phone:px-20 phone:pt-16" data-notes-scroll>
+      <header class="mb-28 flex items-center justify-between gap-16">
+        <p class="text-label uppercase text-black/55">Liner notes</p>
+        <button type="button" class="cursor-pointer rounded-full bg-black/8 px-14 py-10 text-small leading-[0.8] text-black transition-colors duration-300 hover:bg-black hover:text-white focus-visible:bg-black focus-visible:text-white" data-notes-close aria-label="Close the liner notes">Close</button>
+      </header>
+      <p class="text-label text-black/60">macOS 26+ · Menu bar app</p>
+      <h2 class="mb-20 text-h2 text-black">ZooClips</h2>
+      <p class="max-w-measure text-lead text-black">The Mac's clipboard holds one thing, so a busy day of copying costs one of three chores.</p>
+      <ul class="my-16 flex flex-col gap-6">
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Copy the same thing twice.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Keep a scratch file open for snippets.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Hand a cloud clipboard everything you copy.</li>
+      </ul>
+      <p class="max-w-measure text-body text-black/75">ZooClips keeps what you copy on your Mac and hands it back with Shift-Command-V. It has no network access at all: no account, no sync, no analytics, no ads, and the App Store build has no network entitlement to ask for.</p>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">01</span>Find</h3>
+      <p class="max-w-measure text-body text-black/75">Shift-Command-V, rebindable, or a click on the menu bar icon opens the list: type to search, arrows and Return to pick, and Command-1 to 9 for the newest rows. Picking a clip copies it and you paste with Command-V, so ZooClips never asks for Accessibility access. Rows sit under Today, Yesterday and dated headers; the right arrow opens a full preview, Delete twice removes one, and every key in the list can be rebound.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">02</span>What it keeps</h3>
+      <p class="max-w-measure text-body text-black/75">Plain and rich text, images, PDFs, files, links and colour codes, each kind switchable, with image previews and a swatch beside every colour. Copy the text in an image reads it on your Mac. Clean links, off until you turn it on, strips utm_, fbclid, gclid and other trackers before a link is saved. History holds 10 to 1000 items, 200 by default, and skips clips over 30 MB unless you change the limit.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">03</span>What it skips</h3>
+      <p class="max-w-measure text-body text-black/75">Anything a password manager marks as concealed is never stored. Built-in patterns drop JSON Web Tokens, OpenAI-style and AWS keys, GitHub and Slack tokens and private key blocks at capture, and you can add your own. Nothing is stored while an excluded app is in front. Privacy mode masks every row one dot per character for a shared screen, and a custom copy shortcut can unwire ZooClips from the clipboard altogether, so it saves only what you press for.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">04</span>The squirrel</h3>
+      <p class="max-w-measure text-body text-black/75">The menu bar icon is a squirrel gnawing a hazelnut, a mouse eating a sheet of paper or a clipboard turning its page whenever you copy, drawn from shapes so it stays crisp on every display; two switches keep it still. Six themes, a colour per clip type, Launch at Login, and every setting in one JSON file to carry to another Mac, with your clips staying behind.</p>
+    </article>
+      
+      <footer class="mt-40 flex flex-wrap items-center gap-12 border-t border-black/10 pt-24">
+        <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zooclips/id6809502834" class="rounded-full bg-black px-16 py-12 text-small leading-[0.8] text-[#b9b9b9] no-underline transition-colors duration-300 hover:text-white">Open ZooClips</a>
+        
+      </footer>
+    </div>
+  </aside>
+<aside class="notes-sheet fixed inset-y-0 right-0 z-[80] w-[min(100vw,540px)] border-l border-black/10 bg-[#f6f3ec] shadow-[-24px_0_60px_rgb(0_0_0/0.16)] phone:inset-x-0 phone:top-[12dvh] phone:w-auto phone:rounded-t-[22px] phone:border-l-0 phone:border-t" aria-label="Liner notes for ZooStats" data-notes-sheet="zoostats" inert>
+    <div class="h-full overflow-y-auto overscroll-contain px-28 pt-22 pb-56 phone:px-20 phone:pt-16" data-notes-scroll>
+      <header class="mb-28 flex items-center justify-between gap-16">
+        <p class="text-label uppercase text-black/55">Liner notes</p>
+        <button type="button" class="cursor-pointer rounded-full bg-black/8 px-14 py-10 text-small leading-[0.8] text-black transition-colors duration-300 hover:bg-black hover:text-white focus-visible:bg-black focus-visible:text-white" data-notes-close aria-label="Close the liner notes">Close</button>
+      </header>
+      <p class="text-label text-black/60">macOS 14+ · Menu bar app</p>
+      <h2 class="mb-20 text-h2 text-black">ZooStats</h2>
+      <p class="max-w-measure text-lead text-black">Keeping an eye on a Mac's load usually costs one of three chores.</p>
+      <ul class="my-16 flex flex-col gap-6">
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Keep Activity Monitor open in a corner.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Read a row of tiny numbers in the menu bar.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Install a monitor heavier than what it measures.</li>
+      </ul>
+      <p class="max-w-measure text-body text-black/75">ZooStats puts CPU, GPU, memory and network next to the clock, as a number or as an animal that runs faster the busier its stat gets. It idles under 1% CPU, pauses when the display sleeps or the screen locks, and sends nothing anywhere: no account, no tracking, and no external endpoint in the App Store build.</p>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">01</span>Pin</h3>
+      <p class="max-w-measure text-body text-black/75">Any stat can wear any look: a fox, a hare, a bird or a piglet, or the plain number. One animal runs per stat; pinning another swaps it in place. Three quick looks set it up at once: a fox on the CPU, memory and CPU tagged, or three animals and a number. The animals turn red past a threshold you set.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">02</span>Tag</h3>
+      <p class="max-w-measure text-body text-black/75">Each tile can carry a name tag and its value, renamed as you like, in your own text and pill colours, laid out across or stacked, above or below the animal.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">03</span>Click</h3>
+      <p class="max-w-measure text-body text-black/75">A click opens live charts with the detail. CPU splits into user and system, performance and efficiency cores. Memory shows app, wired, compressed, cached, swap and free, with the kernel's own pressure verdict, the one Activity Monitor uses. GPU gives device and renderer use; network gives up, down, both peaks, the interface and the local addresses. History draws as flowing curves or per-second bars.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">04</span>Alarms</h3>
+      <p class="max-w-measure text-body text-black/75">Up to ten alarms, above or below a line on any stat: a banner and a sound, one of the animals' or your own file, repeating at the interval you set, with a snooze of 5 minutes by default.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">05</span>Settings</h3>
+      <p class="max-w-measure text-body text-black/75">Gum Dark, One Dark or Dracula for the popover, Launch at Login, and every setting, pins, alarms, theme and tags, saved in one file to carry to another Mac.</p>
+    </article>
+      
+      <footer class="mt-40 flex flex-wrap items-center gap-12 border-t border-black/10 pt-24">
+        <a target="_blank" rel="noopener" href="https://apps.apple.com/app/zoostats/id6788886397" class="rounded-full bg-black px-16 py-12 text-small leading-[0.8] text-[#b9b9b9] no-underline transition-colors duration-300 hover:text-white">Open ZooStats</a>
+        
+      </footer>
+    </div>
+  </aside>
+<aside class="notes-sheet fixed inset-y-0 right-0 z-[80] w-[min(100vw,540px)] border-l border-black/10 bg-[#f6f3ec] shadow-[-24px_0_60px_rgb(0_0_0/0.16)] phone:inset-x-0 phone:top-[12dvh] phone:w-auto phone:rounded-t-[22px] phone:border-l-0 phone:border-t" aria-label="Liner notes for Sweepic" data-notes-sheet="sweepic" inert>
+    <div class="h-full overflow-y-auto overscroll-contain px-28 pt-22 pb-56 phone:px-20 phone:pt-16" data-notes-scroll>
+      <header class="mb-28 flex items-center justify-between gap-16">
+        <p class="text-label uppercase text-black/55">Liner notes</p>
+        <button type="button" class="cursor-pointer rounded-full bg-black/8 px-14 py-10 text-small leading-[0.8] text-black transition-colors duration-300 hover:bg-black hover:text-white focus-visible:bg-black focus-visible:text-white" data-notes-close aria-label="Close the liner notes">Close</button>
+      </header>
+      <p class="text-label text-black/60">iOS 18+ · iPhone and iPad</p>
+      <h2 class="mb-20 text-h2 text-black">Sweepic</h2>
+      <p class="max-w-measure text-lead text-black">Clearing out a camera roll in Photos means a lot of small chores.</p>
+      <ul class="my-16 flex flex-col gap-6">
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Select, scroll, select again.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Lose your place every time you stop.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Find out later what you deleted by mistake.</li>
+      </ul>
+      <p class="max-w-measure text-body text-black/75">Sweepic shows one photo at a time and asks one question. Right keeps it, left puts it in the bin, up leaves it for later. Every decision is remembered, even after a reboot, and nothing is deleted until you say so.</p>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">01</span>Swipe</h3>
+      <p class="max-w-measure text-body text-black/75">Swipe, or use the three buttons under the card. Pinch a card to check the detail. Videos play while you decide, with sound and a mute switch on the card, and the Silent switch still wins; hold a Live Photo to play it. A Pictures and Videos switch at the top sweeps one kind at a time, and a count says how many are kept, maybe and in the bin.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">02</span>Pick where to start</h3>
+      <p class="max-w-measure text-body text-black/75">Browse by Years, Months or All, sweep a whole year, or tap a moment to start from there. Kept photos wear a heart in the grid and are never shown again. Photos kept only in iCloud are fetched through Photos when their card comes up.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">03</span>Change your mind</h3>
+      <p class="max-w-measure text-body text-black/75">Undo steps back as far as you like. The bin is Sweepic's own: bring any photo back out of it, and when you empty it Sweepic asks first, then iOS confirms, and the photos still wait 30 days in Recently Deleted. Settings can restore without asking, or reset every decision.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">04</span>Looks</h3>
+      <p class="max-w-measure text-body text-black/75">Two looks: Bubble, bright and springy, and Blueprint, clean and sharp. Both follow the system's dark mode, answer each swipe with a haptic tap, and give VoiceOver keep and remove actions on the card.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">05</span>Private</h3>
+      <p class="max-w-measure text-body text-black/75">Sweepic asks for photo access once and makes no network requests of its own: no account, no analytics, no ads, no tracking, no third-party code. iPhone, and iPad in any orientation, in English, Spanish and Simplified Chinese.</p>
+    </article>
+      
+      <footer class="mt-40 flex flex-wrap items-center gap-12 border-t border-black/10 pt-24">
+        <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6808285003" class="rounded-full bg-black px-16 py-12 text-small leading-[0.8] text-[#b9b9b9] no-underline transition-colors duration-300 hover:text-white">Open Sweepic</a>
+        
+      </footer>
+    </div>
+  </aside>
+<aside class="notes-sheet fixed inset-y-0 right-0 z-[80] w-[min(100vw,540px)] border-l border-black/10 bg-[#f6f3ec] shadow-[-24px_0_60px_rgb(0_0_0/0.16)] phone:inset-x-0 phone:top-[12dvh] phone:w-auto phone:rounded-t-[22px] phone:border-l-0 phone:border-t" aria-label="Liner notes for lazyaws" data-notes-sheet="lazyaws" inert>
+    <div class="h-full overflow-y-auto overscroll-contain px-28 pt-22 pb-56 phone:px-20 phone:pt-16" data-notes-scroll>
+      <header class="mb-28 flex items-center justify-between gap-16">
+        <p class="text-label uppercase text-black/55">Liner notes</p>
+        <button type="button" class="cursor-pointer rounded-full bg-black/8 px-14 py-10 text-small leading-[0.8] text-black transition-colors duration-300 hover:bg-black hover:text-white focus-visible:bg-black focus-visible:text-white" data-notes-close aria-label="Close the liner notes">Close</button>
+      </header>
+      <p class="text-label text-black/60">macOS · Linux · Windows · Terminal app</p>
+      <h2 class="mb-20 text-h2 text-black">lazyaws</h2>
+      <p class="max-w-measure text-lead text-black">Looking something up in AWS usually means one of three chores.</p>
+      <ul class="my-16 flex flex-col gap-6">
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Click through the console, one service tab at a time.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Remember the exact aws CLI flags.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Hope nobody presses the wrong button in production.</li>
+      </ul>
+      <p class="max-w-measure text-body text-black/75">lazyaws puts the services you check every day in one keyboard-driven terminal screen, and it cannot change anything unless you start it with --allow-writes. That rule is enforced in the AWS client itself, before a call is signed or sent; config can tighten it but never loosen it. Nothing phones home.</p>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">01</span>Panels</h3>
+      <p class="max-w-measure text-body text-black/75">Profiles, ECS, EC2, S3, EKS, ECR, Secrets Manager, VPC and PrivateLink, a number key each. ECS drills from cluster to service to task, with deployments, events, scaling, task definitions and a live-tailing CloudWatch Logs tab. S3 gives presigned URLs and versions, ECR a lifecycle-policy dry run, VPC its subnets, routes, gateways and endpoints, Secrets their rotation and replication with the value masked until you press v.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">02</span>Move</h3>
+      <p class="max-w-measure text-body text-black/75">Press : for the command bar: fuzzy matching, a live preview and Tab completion, so :ecs:my-cluster:my-service or :profiles:staging is one line. / filters any list, y shows the full id or ARN, ? lists every key the focused panel answers to, and the mouse works too. Four keymaps: international (the default, for AltGr layouts), lazy for lazydocker hands, vim and emacs; every key can be rebound.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">03</span>Read-only, visibly</h3>
+      <p class="max-w-measure text-body text-black/75">A badge in the footer always says [read-only] or [writes]. Read-only still browses, filters, tails logs, reveals secrets, makes presigned URLs and downloads objects. Start with --allow-writes and a unlocks the actions: scale or redeploy a service, exec into a task or stop it, connect to an instance over SSM, accept or reject PrivateLink connections, with the endpoint id typed to reject a live one.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">04</span>Profiles</h3>
+      <p class="max-w-measure text-body text-black/75">Profiles come from ~/.aws/config, and switching one reloads every tab without a restart. An expired SSO session gets one message with the exact aws sso login line to run. Settings, on o, write to your config.yml and keep its comments.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">05</span>Chat</h3>
+      <p class="max-w-measure text-body text-black/75">Off until you turn it on. Then A opens a chat on whichever Bedrock models your own account can call, with streaming answers, foldable code and a model picker; the profile, region and account ID go with each question. On anthropic.claude-sonnet-4-6 a question costs about $0.013, on amazon.nova-micro-v1:0 about $0.00014.</p>
+    </article>
+      <article class="mt-36">
+        <div class="mb-16 overflow-hidden rounded-[14px] bg-[#16170f] px-18 py-16 font-mono text-small leading-[1.6] text-[#e8f5e9] phone:px-12 phone:text-label" aria-hidden="true">
+          <p class="cli-cmd whitespace-nowrap"><span class="text-[#7f8c83]">$ </span>brew install noelruault/tap/lazyaws</p>
+          
+        </div>
+        <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">06</span>Shell</h3>
+        <p class="max-w-measure text-body text-black/75">Homebrew on macOS and Linux, arm64 and amd64; go install; or a release archive, Windows included, with SHA256 sums. Early days: expect rough edges and breaking changes.</p>
+      </article>
+      <footer class="mt-40 flex flex-wrap items-center gap-12 border-t border-black/10 pt-24">
+        <a target="_blank" rel="noopener" href="https://github.com/noelruault/lazyaws" class="rounded-full bg-black px-16 py-12 text-small leading-[0.8] text-[#b9b9b9] no-underline transition-colors duration-300 hover:text-white">Open lazyaws</a>
+        <a target="_blank" rel="noopener" href="https://github.com/noelruault/lazyaws" class="text-small text-black/70 underline decoration-black/30 underline-offset-4 transition-colors duration-300 hover:text-black">Source on GitHub, MIT</a>
+      </footer>
+    </div>
+  </aside>
+<aside class="notes-sheet fixed inset-y-0 right-0 z-[80] w-[min(100vw,540px)] border-l border-black/10 bg-[#f6f3ec] shadow-[-24px_0_60px_rgb(0_0_0/0.16)] phone:inset-x-0 phone:top-[12dvh] phone:w-auto phone:rounded-t-[22px] phone:border-l-0 phone:border-t" aria-label="Liner notes for typstmd" data-notes-sheet="typstmd" inert>
+    <div class="h-full overflow-y-auto overscroll-contain px-28 pt-22 pb-56 phone:px-20 phone:pt-16" data-notes-scroll>
+      <header class="mb-28 flex items-center justify-between gap-16">
+        <p class="text-label uppercase text-black/55">Liner notes</p>
+        <button type="button" class="cursor-pointer rounded-full bg-black/8 px-14 py-10 text-small leading-[0.8] text-black transition-colors duration-300 hover:bg-black hover:text-white focus-visible:bg-black focus-visible:text-white" data-notes-close aria-label="Close the liner notes">Close</button>
+      </header>
+      <p class="text-label text-black/60">Browser · CLI · Web app</p>
+      <h2 class="mb-20 text-h2 text-black">typstmd</h2>
+      <p class="max-w-measure text-lead text-black">A good-looking PDF out of Markdown usually costs one of three chores.</p>
+      <ul class="my-16 flex flex-col gap-6">
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Upload the file to somebody's server.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Wrestle a LaTeX toolchain.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Accept whatever a generic exporter gives you.</li>
+      </ul>
+      <p class="max-w-measure text-body text-black/75">typstmd removes all three. The Typst compiler runs as WebAssembly inside your tab, so a confidential report never leaves it, there is no account to create, and it keeps working offline after the first load. The output is real Typst, so the styling stays yours.</p>
+      <article class="mt-36">
+      <figure class="mb-16 overflow-hidden rounded-[14px] border border-black/10 bg-[#e9e6dd] shadow-[0_14px_36px_rgb(0_0_0/0.12)]" style="aspect-ratio:430/640" data-clip="/apps/typstmd/notes/write" data-clip-alt="Markdown typed into the editor while the page under it re-typesets line by line"></figure>
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">01</span>Write</h3>
+      <p class="max-w-measure text-body text-black/75">Paste or type Markdown, or drop a .md file on the page, and the page below re-typesets as you go; drop an image and it goes in the document. GitHub-flavoured Markdown comes through: tables, footnotes, emoji, ==highlights==, ~sub~ and ^super^, and Mermaid diagrams drawn as native Typst rather than a flat image.</p>
+    </article>
+      <article class="mt-36">
+      <figure class="mb-16 overflow-hidden rounded-[14px] border border-black/10 bg-[#e9e6dd] shadow-[0_14px_36px_rgb(0_0_0/0.12)]" style="aspect-ratio:430/640" data-clip="/apps/typstmd/notes/pages" data-clip-alt="The showcase report maximised and scrolled through its first pages"></figure>
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">02</span>Pages</h3>
+      <p class="max-w-measure text-body text-black/75">Five front-matter keys mean something: title, author, date, lang and toc; set lang: es and quotes, hyphenation and the contents follow. The showcase report runs to eight pages from plain Markdown: a cover band, a contents page, severity pills, metadata cards, code evidence and a diagram.</p>
+    </article>
+      <article class="mt-36">
+      <figure class="mb-16 overflow-hidden rounded-[14px] border border-black/10 bg-[#e9e6dd] shadow-[0_14px_36px_rgb(0_0_0/0.12)]" style="aspect-ratio:430/640" data-clip="/apps/typstmd/notes/themes" data-clip-alt="The same report switching between the Academic, Report and Typstmd themes"></figure>
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">03</span>Themes</h3>
+      <p class="max-w-measure text-body text-black/75">One picker holds six built-in themes, three Typst Universe starters and the files you bring. Switch, and the same document re-renders in the new look. Edit template opens any theme's Typst for you to change; Reset brings the original back.</p>
+    </article>
+      <article class="mt-36">
+      <figure class="mb-16 overflow-hidden rounded-[14px] border border-black/10 bg-[#e9e6dd] shadow-[0_14px_36px_rgb(0_0_0/0.12)]" style="aspect-ratio:430/640" data-clip="/apps/typstmd/notes/starters" data-clip-alt="A short note re-typeset as a basic résumé, a charged IEEE paper and a graceful-genetics Oxford masthead"></figure>
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">04</span>Starters</h3>
+      <p class="max-w-measure text-body text-black/75">The three Typst Universe starters set the same note as a résumé, an IEEE paper or an Oxford physics masthead. A starter's package is fetched from packages.typst.org when you pick it; your text still never leaves the tab.</p>
+    </article>
+      <article class="mt-36">
+      <figure class="mb-16 overflow-hidden rounded-[14px] border border-black/10 bg-[#e9e6dd] shadow-[0_14px_36px_rgb(0_0_0/0.12)]" style="aspect-ratio:430/640" data-clip="/apps/typstmd/notes/comfort" data-clip-alt="The editor switched to dark mode, then to the Ayu Mirage and One Dark colour schemes, with the page below"></figure>
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">05</span>Comfort</h3>
+      <p class="max-w-measure text-body text-black/75">Settings hold dark mode, five Ayu and One editor colour schemes, and a switch for whether one Enter is a line break. The draft saves itself in the browser, so it is still there when you come back.</p>
+    </article>
+      <article class="mt-36">
+      <figure class="mb-16 overflow-hidden rounded-[14px] border border-black/10 bg-[#e9e6dd] shadow-[0_14px_36px_rgb(0_0_0/0.12)]" style="aspect-ratio:430/640" data-clip="/apps/typstmd/notes/template" data-clip-alt="A letterhead .typ file dropped on the page, after which the document is restyled and the picker names the file"></figure>
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">06</span>Your template</h3>
+      <p class="max-w-measure text-body text-black/75">Drop any .typ file on the page and it becomes a template, saved in your browser and listed with the built-ins. Or click Onboard your agent: it copies a prompt that has Claude, Codex, Cursor or OpenCode write a typstmd template for the layout you describe.</p>
+    </article>
+      <article class="mt-36">
+      <figure class="mb-16 overflow-hidden rounded-[14px] border border-black/10 bg-[#e9e6dd] shadow-[0_14px_36px_rgb(0_0_0/0.12)]" style="aspect-ratio:430/640" data-clip="/apps/typstmd/notes/download" data-clip-alt="The generated Typst source shown behind the page, then the Download PDF button pressed"></figure>
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">07</span>Download</h3>
+      <p class="max-w-measure text-body text-black/75">Every document is standalone Typst: read it in the source pane, edit it, compile it anywhere, in plain typst or on typst.app. Then Download PDF, or Print it from the browser, with nothing having left the tab.</p>
+    </article>
+      <article class="mt-36">
+        <div class="mb-16 overflow-hidden rounded-[14px] bg-[#16170f] px-18 py-16 font-mono text-small leading-[1.6] text-[#e8f5e9] phone:px-12 phone:text-label" aria-hidden="true">
+          <p class="cli-cmd whitespace-nowrap"><span class="text-[#7f8c83]">$ </span>./cmd/converter.sh report.md --mermaid</p>
+          <p class="cli-out whitespace-nowrap text-[#7f8c83]">output/report.pdf</p>
+        </div>
+        <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">08</span>Shell</h3>
+        <p class="max-w-measure text-body text-black/75">The same conversion from the shell, for scripts and batch work: Pandoc with Lua filters, Typst as the PDF engine. Both front-ends produce the same document, checked byte for byte by the test suite.</p>
+      </article>
+      <footer class="mt-40 flex flex-wrap items-center gap-12 border-t border-black/10 pt-24">
+        <a target="_blank" rel="noopener" href="https://noelruault.github.io/typstmd/" class="rounded-full bg-black px-16 py-12 text-small leading-[0.8] text-[#b9b9b9] no-underline transition-colors duration-300 hover:text-white">Open typstmd</a>
+        <a target="_blank" rel="noopener" href="https://github.com/noelruault/typstmd" class="text-small text-black/70 underline decoration-black/30 underline-offset-4 transition-colors duration-300 hover:text-black">Source on GitHub, MIT</a>
+      </footer>
+    </div>
+  </aside>
+<aside class="notes-sheet fixed inset-y-0 right-0 z-[80] w-[min(100vw,540px)] border-l border-black/10 bg-[#f6f3ec] shadow-[-24px_0_60px_rgb(0_0_0/0.16)] phone:inset-x-0 phone:top-[12dvh] phone:w-auto phone:rounded-t-[22px] phone:border-l-0 phone:border-t" aria-label="Liner notes for PlaneChat" data-notes-sheet="planechat" inert>
+    <div class="h-full overflow-y-auto overscroll-contain px-28 pt-22 pb-56 phone:px-20 phone:pt-16" data-notes-scroll>
+      <header class="mb-28 flex items-center justify-between gap-16">
+        <p class="text-label uppercase text-black/55">Liner notes</p>
+        <button type="button" class="cursor-pointer rounded-full bg-black/8 px-14 py-10 text-small leading-[0.8] text-black transition-colors duration-300 hover:bg-black hover:text-white focus-visible:bg-black focus-visible:text-white" data-notes-close aria-label="Close the liner notes">Close</button>
+      </header>
+      <p class="text-label text-black/60">iOS 18+ · Android 12+ · Mobile app</p>
+      <h2 class="mb-20 text-h2 text-black">PlaneChat</h2>
+      <p class="max-w-measure text-lead text-black">On a plane, in a basement or at a festival, a message to someone a few seats away usually costs one of three chores.</p>
+      <ul class="my-16 flex flex-col gap-6">
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Pay for the plane's Wi-Fi.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Wait until you land.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Give a stranger your phone number.</li>
+      </ul>
+      <p class="max-w-measure text-body text-black/75">PlaneChat connects nearby iPhones and Android phones directly. It needs no account, phone number or email, with no server in the middle and no tracking or analytics. In airplane mode, turn Bluetooth and Wi-Fi back on to connect.</p>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">01</span>Radios</h3>
+      <p class="max-w-measure text-body text-black/75">An iPhone and an Android phone can find each other over Bluetooth or on the same Wi-Fi network. The iPhone app also supports Apple's Multipeer and peer-to-peer Wi-Fi. People nearby appear as bubbles on a radar, including those reached through other phones.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">02</span>Out of range</h3>
+      <p class="max-w-measure text-body text-black/75">Every phone replays the last 20 minutes of messages to phones that come into range, still sealed, so a message hops seat to seat. A contact who walks past can carry one to a friend out of range, encrypted, for up to a day. You can turn relaying for others off. A small game, Pass it along, shows how messages hop while you wait.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">03</span>Rooms</h3>
+      <p class="max-w-measure text-body text-black/75">Everyone in range has a public room that asks once before you join and hides strangers until you accept them. A private room opens from a shared code; the app suggests one. In an invite-only room the maker picks the members, and removing someone changes the room's key. Reply, @-mention and edit, with every edit shown to everyone.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">04</span>Private</h3>
+      <p class="max-w-measure text-body text-black/75">Nobody can write to you until you accept them, and Friends only makes you invisible to everyone else. Private chats are end-to-end encrypted with a fresh key per message and padded sizes; compare a short safety code in person to know it is them. Messages can disappear after 5 minutes, an hour, a day or a week.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">05</span>On this phone only</h3>
+      <p class="max-w-measure text-body text-black/75">Chats are kept encrypted on this phone and out of backups, the newest 1,024 messages. Delete one with a long press, a chat with a swipe, all of them from Settings, or Erase everything at once. The app switcher can hide the screen, and notifications for requests and messages can hide their previews.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">06</span>Safe</h3>
+      <p class="max-w-measure text-body text-black/75">For ages 18 and up, with Terms to accept before the radios start. Block or report anyone: the report sheet shows exactly what will be sent before it is emailed, and reports are answered within 24 hours. Offensive words are hidden by default, and a listed word asks before it is sent.</p>
+    </article>
+      
+      <footer class="mt-40 flex flex-wrap items-center gap-12 border-t border-black/10 pt-24">
+        <a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6821333525" class="rounded-full bg-black px-16 py-12 text-small leading-[0.8] text-[#b9b9b9] no-underline transition-colors duration-300 hover:text-white">Open PlaneChat</a>
+        <a target="_blank" rel="noopener" href="/planechat/" class="text-small text-black/70 underline decoration-black/30 underline-offset-4 transition-colors duration-300 hover:text-black">Support, privacy and terms</a>
+      </footer>
+    </div>
+  </aside>
+<aside class="notes-sheet fixed inset-y-0 right-0 z-[80] w-[min(100vw,540px)] border-l border-black/10 bg-[#f6f3ec] shadow-[-24px_0_60px_rgb(0_0_0/0.16)] phone:inset-x-0 phone:top-[12dvh] phone:w-auto phone:rounded-t-[22px] phone:border-l-0 phone:border-t" aria-label="Liner notes for Genogram" data-notes-sheet="genogram" inert>
+    <div class="h-full overflow-y-auto overscroll-contain px-28 pt-22 pb-56 phone:px-20 phone:pt-16" data-notes-scroll>
+      <header class="mb-28 flex items-center justify-between gap-16">
+        <p class="text-label uppercase text-black/55">Liner notes</p>
+        <button type="button" class="cursor-pointer rounded-full bg-black/8 px-14 py-10 text-small leading-[0.8] text-black transition-colors duration-300 hover:bg-black hover:text-white focus-visible:bg-black focus-visible:text-white" data-notes-close aria-label="Close the liner notes">Close</button>
+      </header>
+      <p class="text-label text-black/60">macOS 15+ · Mac app</p>
+      <h2 class="mb-20 text-h2 text-black">Genogram</h2>
+      <p class="max-w-measure text-lead text-black">For therapists, social workers, clinicians, coaches and family historians, a genogram usually costs one of three chores.</p>
+      <ul class="my-16 flex flex-col gap-6">
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Draw it by hand and redraw it at every change.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Drag shapes in a generic diagram tool that knows nothing of families.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Keep a client's family in somebody's cloud.</li>
+      </ul>
+      <p class="max-w-measure text-body text-black/75">Genogram draws the chart from a plain-text file and lets you edit it either way: on the canvas, or in the Source pane beside it. Both change the same .mmd file, readable in any editor and keepable in version control. No account, no network access, no analytics; the files are yours.</p>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">01</span>People and unions</h3>
+      <p class="max-w-measure text-body text-black/75">Sex and gender marks, births, deaths, ages and the index person, pets included. Marriage, engagement, dating, cohabitation, separation, divorce, widowhood, affairs and more, each with its dates; children biological, adopted or fostered, twins, pregnancies and losses. Generations are laid out for you, and you can pin anyone where you want.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">02</span>Bonds and conditions</h3>
+      <p class="max-w-measure text-body text-black/75">Emotional relationships in the notation: close, fused, distant, conflict, hostile, cutoff and repaired, abuse and neglect, and more. Conditions such as illness and addiction are colour-coded with a legend on the canvas, with a medical pedigree view. Ties go beyond kin too: friends, neighbours, colleagues, managers and organizations. Households, places and cited sources sit on the same chart.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">03</span>Work on it</h3>
+      <p class="max-w-measure text-body text-black/75">Add parents, partners, children and siblings from the person; edit every detail in the inspector without touching syntax; draw a relationship by picking a kind and clicking two people. A table lists everyone, Find searches, bookmarks jump on Command-1 to 9, and one file can hold several GenoMaps of the same people. Line Styles restyles any line to match your own key. In the Source pane, a mistake is flagged by line and column as you type, with a fix to apply. Light and dark.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">04</span>In and out</h3>
+      <p class="max-w-measure text-body text-black/75">Import GenoPro .gno and GEDCOM files; anything the format cannot hold is listed at the top. Export PNG, PDF, SVG or GEDCOM, print on one page or tiled at full size. Copy Prompt for AI puts the language and your document on the clipboard for an assistant of your choice, and Paste from AI brings its draft back; the app itself never contacts an AI.</p>
+    </article>
+      
+      <footer class="mt-40 flex flex-wrap items-center gap-12 border-t border-black/10 pt-24">
+        <a target="_blank" rel="noopener" href="/apps/genogram/" class="rounded-full bg-black px-16 py-12 text-small leading-[0.8] text-[#b9b9b9] no-underline transition-colors duration-300 hover:text-white">Open Genogram</a>
+        
+      </footer>
+    </div>
+  </aside>
+<aside class="notes-sheet fixed inset-y-0 right-0 z-[80] w-[min(100vw,540px)] border-l border-black/10 bg-[#f6f3ec] shadow-[-24px_0_60px_rgb(0_0_0/0.16)] phone:inset-x-0 phone:top-[12dvh] phone:w-auto phone:rounded-t-[22px] phone:border-l-0 phone:border-t" aria-label="Liner notes for recorder-osx" data-notes-sheet="recorder-osx" inert>
+    <div class="h-full overflow-y-auto overscroll-contain px-28 pt-22 pb-56 phone:px-20 phone:pt-16" data-notes-scroll>
+      <header class="mb-28 flex items-center justify-between gap-16">
+        <p class="text-label uppercase text-black/55">Liner notes</p>
+        <button type="button" class="cursor-pointer rounded-full bg-black/8 px-14 py-10 text-small leading-[0.8] text-black transition-colors duration-300 hover:bg-black hover:text-white focus-visible:bg-black focus-visible:text-white" data-notes-close aria-label="Close the liner notes">Close</button>
+      </header>
+      <p class="text-label text-black/60">macOS 14.2+ · Menu bar app</p>
+      <h2 class="mb-20 text-h2 text-black">recorder-osx</h2>
+      <p class="max-w-measure text-lead text-black">Recording what a Mac plays usually costs one of three chores.</p>
+      <ul class="my-16 flex flex-col gap-6">
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Install a virtual audio driver.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Reroute your output and stop hearing it.</li>
+        <li class="text-body text-black/55 line-through decoration-black/40 decoration-1">Record everything at once, notifications included.</li>
+      </ul>
+      <p class="max-w-measure text-body text-black/75">recorder-osx taps the audio of the apps you pick with Apple's own process taps, so you keep hearing everything while it records, and the level is exact whatever the volume slider says. No driver, no third-party code, no network code.</p>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">01</span>Pick</h3>
+      <p class="max-w-measure text-body text-black/75">Click the waveform in the menu bar and choose System Audio, the microphone or single apps; an app that is not making sound waits greyed out, and a green dot marks the one that is. In a browser that is the helper process. The mic can be mixed in or saved as its own file, sample-aligned with the rest, and is only asked for when you first turn it on.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">02</span>Record</h3>
+      <p class="max-w-measure text-body text-black/75">One recording is Record, Stop, one file, with Pause leaving the gap out of the same file. Sessions keep listening: a clip opens when audio starts and closes after a quiet spell you set, so you can start it in the morning and come back to a folder of clips. Silence is trimmed at both ends and clips under half a second are dropped. Each app can get its own untrimmed file beside the mix, to line up in an editor.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">03</span>Watch</h3>
+      <p class="max-w-measure text-body text-black/75">The panel shows elapsed time over a flowing level chart, a meter that says when a source has gone silent, and the elapsed time in the menu bar if you want it. Your own global shortcuts start, pause or listen from any app. The last four recordings are a click from Finder.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">04</span>Files</h3>
+      <p class="max-w-measure text-body text-black/75">Float32 WAV at the device's rate by default, or 24-bit WAV, AIFF, ALAC, 256 kbps AAC or FLAC, at 44.1, 48, 88.2 or 96 kHz; the original goes only once the export checks out. Names follow a template of app, date, time, mode and number, in a folder per day or per app, and never overwrite. Saved in Music by default, or anywhere.</p>
+    </article>
+      <article class="mt-36">
+      
+      <h3 class="mb-8 flex items-baseline gap-10 text-lead font-medium text-black"><span class="text-label tabular-nums text-black/45">05</span>Safe</h3>
+      <p class="max-w-measure text-body text-black/75">The file is made good every 2 seconds, so a crash loses at most 2 s, and the next launch recovers whatever was interrupted. Under the folder it shows the hours of disk left, warns under an hour, and stops cleanly before the disk fills. Measured on an M5 Pro: 0.00% CPU at idle, 0.55% while recording. Recording a call may need everyone's consent where you live.</p>
+    </article>
+      
+      <footer class="mt-40 flex flex-wrap items-center gap-12 border-t border-black/10 pt-24">
+        <a href="mailto:contact@blackbao.studio?subject=recorder-osx" class="rounded-full bg-black px-16 py-12 text-small leading-[0.8] text-[#b9b9b9] no-underline transition-colors duration-300 hover:text-white">Open recorder-osx</a>
+        
+      </footer>
+    </div>
+  </aside>
+<div class="sr-only" aria-live="polite" data-announcer></div>
+<div class="sh" data-shell>
+  <div class="sh-menu" id="sh-menu" data-menu>
+  <div class="sh-menu__wrap" data-menu-wrap>
+    <div class="sh-menu__anchor">
+      <nav class="sh-menu__mover" aria-label="Site" data-menu-mover>
+        <a href="https://github.com/blackbaostudio" class="sh-ring sh:bg-white sh:text-black" style="--i:6" data-ring="6" tabindex="-1" aria-label="GITHUB (new tab)" data-hotkey="G" target="_blank" rel="noopener"><span class="sh-ring__band" data-ring-band><span class="sh-ring__label" data-ring-label>GITHUB</span></span></a>
+        <a href="/blog/" class="sh-ring sh:bg-black sh:text-white" style="--i:5" data-ring="5" tabindex="-1" aria-label="BLOG" data-hotkey="B"><span class="sh-ring__band" data-ring-band><span class="sh-ring__label" data-ring-label>BLOG</span></span></a>
+        <a href="/work/" class="sh-ring sh:bg-white sh:text-black" style="--i:4" data-ring="4" tabindex="-1" aria-label="WORK" data-hotkey="W"><span class="sh-ring__band" data-ring-band><span class="sh-ring__label" data-ring-label>WORK</span></span></a>
+        <a href="/apps/" class="sh-ring sh:bg-black sh:text-white" style="--i:3" data-ring="3" tabindex="-1" aria-label="APPS" data-hotkey="A"><span class="sh-ring__band" data-ring-band><span class="sh-ring__label" data-ring-label>APPS</span></span></a>
+        <a href="/" class="sh-ring sh:bg-white sh:text-black" style="--i:2" data-ring="2" tabindex="-1" aria-label="HOME" data-hotkey="H"><span class="sh-ring__band" data-ring-band><span class="sh-ring__label" data-ring-label>HOME</span></span></a>
+        <button type="button" class="sh-ring sh:bg-black sh:text-white" style="--i:1" data-ring="1" aria-label="Menu" aria-expanded="false" aria-controls="sh-menu" data-menu-toggle><span class="sh-ring__band" data-ring-band><span class="sh-ring__label sh-ring__label--x" data-ring-label><svg viewBox="0 0 13 13" aria-hidden="true"><line x1="0.375" y1="6.5" x2="12.625" y2="6.5"/><line x1="6.5" y1="0.375" x2="6.5" y2="12.625"/></svg></span></span></button>
+      </nav>
+    </div>
+  </div>
+</div>
+  <div class="sh-phone" data-phone></div>
+  <div class="sh-profile" id="sh-profile" inert data-profile>
+  <canvas class="sh-profile__hole" data-profile-hole></canvas>
+  <div class="sh-profile__panel" role="dialog" aria-modal="true" aria-label="Black Bao Studio">
+    <div class="sh-profile__inner">
+      <p class="sh-reveal sh-profile__text">Black Bao Studio, a small studio in Alicante crafting meticulously engineered websites. SRE-grade reliability, on-point UI/UX, zero framework bloat. We aim to make every byte you download worth it.</p>
+      <p class="sh-reveal sh-profile__label sh-profile__gap" style="--d:0.09s"><span>Aiming for Lighthouse 100 · every byte earns its download · no frameworks</span></p>
+      <ul class="sh-profile__links sh-profile__gap">
+        <li><a href="https://github.com/blackbaostudio" target="_blank" rel="noopener" class="sh-reveal sh-profile__label" style="--d:0.18s">GitHub</a></li>
+        <li><a href="mailto:contact@blackbao.studio" class="sh-reveal sh-profile__label" style="--d:0.27s" data-profile-last>Email</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+  <button type="button" class="sh-keymap" aria-controls="sh-help" aria-expanded="false" data-keymap><key class="sh-key" style="--value:'?'"><span class="sh:sr-only">?</span></key><span class="sh-keymap__label">keymap</span></button>
+  <div class="sh-help" id="sh-help" role="dialog" aria-modal="true" aria-labelledby="sh-help-title" inert data-help>
+  <div class="sh-help__card">
+    <h2 class="sh-help__title" id="sh-help-title">Keymap</h2>
+    <dl class="sh-help__list">
+      <div><dt><key class="sh-key sh-key--sm" style="--value:'H'"><span class="sh:sr-only">H</span></key></dt><dd>Home</dd></div><div><dt><key class="sh-key sh-key--sm" style="--value:'A'"><span class="sh:sr-only">A</span></key></dt><dd>Apps</dd></div><div><dt><key class="sh-key sh-key--sm" style="--value:'W'"><span class="sh:sr-only">W</span></key></dt><dd>Work</dd></div><div><dt><key class="sh-key sh-key--sm" style="--value:'B'"><span class="sh:sr-only">B</span></key></dt><dd>Blog</dd></div><div><dt><key class="sh-key sh-key--sm" style="--value:'G'"><span class="sh:sr-only">G</span></key></dt><dd>GitHub (new tab)</dd></div>
+      <div><dt><key class="sh-key sh-key--sm" style="--value:'M'"><span class="sh:sr-only">M</span></key></dt><dd>Open or close the menu</dd></div>
+      <div><dt><key class="sh-key sh-key--sm" style="--value:'P'"><span class="sh:sr-only">P</span></key></dt><dd>Pick up the phone: who we are</dd></div>
+      <div><dt><key class="sh-key sh-key--sm" style="--value:'?'"><span class="sh:sr-only">?</span></key></dt><dd>This keymap</dd></div>
+      <div><dt><key class="sh-key sh-key--sm" style="--value:'Esc'"><span class="sh:sr-only">Esc</span></key></dt><dd>Close whatever is open</dd></div>
+    </dl>
+    <dl class="sh-help__list" data-help-section></dl>
+  </div>
+</div>
+</div>
+</body>
+</html>
